@@ -1,0 +1,8 @@
+marimo>=0.19
+torch
+torchdiffeq
+numpy
+scipy
+matplotlib
+sympy
+pot  # Python Optimal Transport, imported as `ot`
